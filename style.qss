@@ -1,0 +1,409 @@
+/* =====================================================
+   style.qss - Ulti-Games
+   Gom toan bo stylesheet inline trong cac file .ui
+   Cac cua so trung ten widget duoc tach bang objectName:
+   LoginWindow, RegisterWindow, DetailWindow, AboutWindow
+   (MainWindow giu objectName mac dinh "MainWindow")
+   ===================================================== */
+
+/* ---------- Nen cua so + mau chu ---------- */
+/* Trong file .ui cu, mau nen + mau chu dat o cua so se lan xuong moi widget con.
+   Selector "QMainWindow QWidget" lam lai dung dieu do (khong anh huong QMessageBox). */
+QMainWindow,
+QMainWindow QWidget {
+    background-color: #161618;
+    color: white;
+}
+
+QLabel, QCheckBox, QPushButton {
+    color: white;
+}
+
+QPushButton {
+    border: none;
+}
+
+/* ---------- Nut chinh (xanh) ---------- */
+QPushButton#btn_login,
+QPushButton#btn_register,
+QPushButton#btnsearch,
+QPushButton#btn_play_roblox,
+QPushButton#btn_play_minecraft,
+QPushButton#btn_play_apex,
+QPushButton#btn_play_league,
+QPushButton#btn_play_fortnite,
+QPushButton#btn_play_counter,
+QPushButton#btn_play_geometry,
+QPushButton#btn_play_devil,
+QPushButton#btn_play_2048,
+QPushButton#btn_play_osu,
+QPushButton#btn_buy_minecraft,
+QPushButton#btn_buy_roblox,
+QPushButton#btn_buy_apex,
+QPushButton#btn_buy_league,
+QPushButton#btn_add,
+QPushButton#btn_remove,
+QPushButton#btn_edit {
+    border-radius: 15px;
+    background-color: rgb(53, 80, 255);
+    font-size: 15px;
+    color: white;
+}
+
+QPushButton#btn_login:hover,
+QPushButton#btn_register:hover,
+QPushButton#btnsearch:hover,
+QPushButton#btn_play_roblox:hover,
+QPushButton#btn_play_minecraft:hover,
+QPushButton#btn_play_apex:hover,
+QPushButton#btn_play_league:hover,
+QPushButton#btn_play_fortnite:hover,
+QPushButton#btn_play_counter:hover,
+QPushButton#btn_play_geometry:hover,
+QPushButton#btn_play_devil:hover,
+QPushButton#btn_play_2048:hover,
+QPushButton#btn_play_osu:hover,
+QPushButton#btn_buy_minecraft:hover,
+QPushButton#btn_buy_roblox:hover,
+QPushButton#btn_buy_apex:hover,
+QPushButton#btn_buy_league:hover,
+QPushButton#btn_add:hover,
+QPushButton#btn_remove:hover,
+QPushButton#btn_edit:hover {
+    background-color: rgba(53, 80, 255, 228);
+}
+
+QPushButton#btnsearch {
+    font-size: 12px;
+}
+
+/* ---------- Login ---------- */
+#LoginWindow #widget,
+#RegisterWindow #widget {
+    background-color: rgb(39, 39, 39);
+    border-radius: 20px;
+}
+
+#LoginWindow QLineEdit,
+#RegisterWindow QLineEdit {
+    background-color: rgb(39, 39, 39);
+    border: 1px solid grey;
+    border-radius: 10px;
+    font-size: 15px;
+    color: white;
+}
+
+#LoginWindow QLabel#label,
+#RegisterWindow QLabel#label_welcome {
+    font: normal bold 30px Arial;
+    color: white;
+}
+
+#LoginWindow QPushButton#btn_login,
+#RegisterWindow QPushButton#btn_register {
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+/* Nut dang dang link (Login: btn_register, Register: btn_login) */
+#LoginWindow QPushButton#btn_register,
+#RegisterWindow QPushButton#btn_login {
+    background-color: transparent;
+    font: normal bold 15px Arial;
+    color: rgb(53, 80, 255);
+    border-radius: 0;
+}
+
+#LoginWindow QPushButton#btn_register:hover,
+#RegisterWindow QPushButton#btn_login:hover {
+    background-color: transparent;
+    text-decoration: underline;
+}
+
+/* Nut an/hien mat khau */
+#LoginWindow QPushButton#btn_password,
+#RegisterWindow QPushButton#btn_password,
+#RegisterWindow QPushButton#btn_password_2 {
+    background-color: transparent;
+}
+
+/* ---------- MainWindow ---------- */
+#sidebar {
+    background-color: rgb(39, 39, 39);
+    border-radius: 20px;
+}
+
+#sidebar QPushButton {
+    background-color: transparent;
+    border-radius: 10px;
+}
+
+#sidebar QPushButton:hover {
+    background-color: rgb(84, 84, 84);
+}
+
+QPushButton#btn_toggle, QPushButton#btn_toggle_2,
+QPushButton#btn_toggle_3 {
+    border-radius: 10px;
+    background-color: transparent;
+}
+
+QPushButton#btn_toggle:hover, QPushButton#btn_toggle_2,
+QPushButton#btn_toggle_3:hover {
+    background-color: rgb(84, 84, 84);
+}
+
+
+QPushButton#btn_user,
+QPushButton#user_label {
+    border-radius: 30px;
+    background-color: transparent;
+}
+
+QPushButton#btn_user:hover,
+QPushButton#user_label:hover {
+    background-color: rgb(68, 68, 68);
+}
+
+#MainWindow QLabel#label {
+    font: normal bold 30px Arial;
+    color: white;
+}
+
+#MainWindow QLabel#label_7 {
+    font: normal bold 25px Arial;
+}
+
+QFrame#frame_5 {
+    background-color: rgb(39, 39, 39);
+    border-radius: 20px;
+}
+
+/* The game / item cards */
+QFrame#frame,
+QFrame#frame_2,
+QFrame#frame_3,
+QFrame#frame_4,
+QFrame#frame_14,
+QFrame#frame_15,
+QFrame#frame_6,
+QFrame#frame_7,
+QFrame#frame_8,
+QFrame#frame_9,
+QFrame#frame_10,
+QFrame#frame_11,
+QFrame#frame_12,
+QFrame#frame_13 {
+    border: 1px solid grey;
+    border-radius: 30px;
+}
+
+/* Scrollbar */
+QScrollBar:vertical {
+    background-color: rgb(130, 130, 130);
+}
+
+QScrollArea QScrollBar::handle:vertical {
+    background-color: rgb(93, 93, 93);
+    border-radius: 7px;
+}
+
+QScrollArea QScrollBar::handle:vertical:hover {
+    background-color: rgb(43, 43, 43);
+}
+
+/* ---------- Detail ---------- */
+#DetailWindow #widget {
+    background-color: rgb(39, 39, 39);
+    border-radius: 20px;
+}
+
+#DetailWindow QPushButton#btnback {
+    border-radius: 10px;
+    background-color: rgb(53, 80, 255);
+    font-size: 15pt;
+}
+
+#DetailWindow QPushButton#btnback:hover {
+    background-color: rgba(53, 80, 255, 228);
+}
+
+/* Tab game ben trai */
+QPushButton#btn_tab_roblox,
+QPushButton#btn_tab_minecraft,
+QPushButton#btn_tab_apex,
+QPushButton#btn_tab_league,
+QPushButton#btn_tab_fortnite,
+QPushButton#btn_tab_counter,
+QPushButton#btn_tab_geometry,
+QPushButton#btn_tab_devil,
+QPushButton#btn_tab_2048,
+QPushButton#btn_tab_osu {
+    border: 1px solid gray;
+    border-radius: 10px;
+    font: normal bold 15px Arial;
+}
+
+QPushButton#btn_tab_league  { font: normal bold 13px Arial; }
+QPushButton#btn_tab_counter { font: normal bold 14px Arial; }
+
+QPushButton#btn_tab_roblox:hover,
+QPushButton#btn_tab_minecraft:hover,
+QPushButton#btn_tab_apex:hover,
+QPushButton#btn_tab_league:hover,
+QPushButton#btn_tab_fortnite:hover,
+QPushButton#btn_tab_counter:hover,
+QPushButton#btn_tab_geometry:hover,
+QPushButton#btn_tab_devil:hover,
+QPushButton#btn_tab_2048:hover,
+QPushButton#btn_tab_osu:hover {
+    background-color: rgba(172, 172, 172, 230);
+}
+
+/* Install / Run */
+QPushButton#btn_install_roblox,
+QPushButton#btn_install_minecraft,
+QPushButton#btn_install_apex,
+QPushButton#btn_install_league,
+QPushButton#btn_install_fortnite,
+QPushButton#btn_install_counter,
+QPushButton#btn_run_geometry,
+QPushButton#btn_run_devil,
+QPushButton#btn_run_2048,
+QPushButton#btn_install_osu {
+    border-radius: 10px;
+    background-color: rgb(53, 80, 255);
+    color: white;
+    font-size: 13pt;
+}
+
+QPushButton#btn_install_roblox:hover,
+QPushButton#btn_install_minecraft:hover,
+QPushButton#btn_install_apex:hover,
+QPushButton#btn_install_league:hover,
+QPushButton#btn_install_fortnite:hover,
+QPushButton#btn_install_counter:hover,
+QPushButton#btn_run_geometry:hover,
+QPushButton#btn_run_devil:hover,
+QPushButton#btn_run_2048:hover,
+QPushButton#btn_install_osu:hover {
+    background-color: rgba(53, 80, 255, 228);
+}
+
+/* Learn more (nut trang) */
+QPushButton#btn_learn_roblox,
+QPushButton#btn_learn_minecraft,
+QPushButton#btn_learn_apex,
+QPushButton#btn_learn_league,
+QPushButton#btn_learn_fortnite,
+QPushButton#btn_learn_counter,
+QPushButton#btn_learn_geometry,
+QPushButton#btn_learn_devil,
+QPushButton#btn_learn_2048,
+QPushButton#btn_learn_osu {
+    border-radius: 10px;
+    background-color: white;
+    color: black;
+    border: 2px solid rgb(53, 80, 255);
+}
+
+QPushButton#btn_learn_roblox:hover,
+QPushButton#btn_learn_minecraft:hover,
+QPushButton#btn_learn_apex:hover,
+QPushButton#btn_learn_league:hover,
+QPushButton#btn_learn_fortnite:hover,
+QPushButton#btn_learn_counter:hover,
+QPushButton#btn_learn_geometry:hover,
+QPushButton#btn_learn_devil:hover,
+QPushButton#btn_learn_2048:hover,
+QPushButton#btn_learn_osu:hover {
+    background-color: rgba(209, 209, 209, 231);
+}
+
+/* Mo ta - chu 17px */
+#DetailWindow QLabel#label_13,
+#DetailWindow QLabel#label_14,
+#DetailWindow QLabel#label_16,
+#DetailWindow QLabel#label_17,
+#DetailWindow QLabel#label_19,
+#DetailWindow QLabel#label_22 {
+    font: normal bold 17px Arial;
+}
+
+/* Type / Note - chu 13px */
+#DetailWindow QLabel#label_7,
+#DetailWindow QLabel#label_8,
+#DetailWindow QLabel#label_15,
+#DetailWindow QLabel#label_18,
+#DetailWindow QLabel#label_20,
+#DetailWindow QLabel#label_21 {
+    font: normal bold 13px Arial;
+}
+
+/* Geometry Dash / Level Devil - chu 15px */
+#DetailWindow QLabel#label_23,
+#DetailWindow QLabel#label_24,
+#DetailWindow QLabel#label_25,
+#DetailWindow QLabel#label_26 {
+    font: normal bold 15px Arial;
+}
+
+/* ---------- About ---------- */
+#AboutWindow QLabel#label_3 {
+    font: normal bold 13px Arial;
+}
+
+QPushButton#btn_github {
+    background-color: transparent;
+    font: normal bold 15px Arial;
+    color: rgb(46, 146, 255);
+}
+
+QPushButton#btn_github:hover {
+    text-decoration: underline;
+}
+
+/* ---------- Manage ---------- */
+QListWidget#listWidget {
+    background-color: #2b2b2b;
+    border: 1px solid #444;
+    border-radius: 8px;
+    padding: 5px;
+}
+
+QListWidget#listWidget::item {
+    color: #ffffff;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+QListWidget#listWidget::item:hover {
+    background-color: #3c3f41;
+}
+
+QListWidget#listWidget::item:selected {
+    background-color: #0078d7;
+    color: #000000;
+}
+
+QMessageBox {
+        background-color: #272727;
+}
+
+QMessageBox QLabel {
+        color: white;
+            background-color: transparent;
+}
+
+QMessageBox QPushButton {
+        background-color: rgb(53, 80, 255);
+            color: white;
+                border-radius: 8px;
+                    padding: 6px 24px;
+}
+
+/* ---------- 2048 va osu! ---------- */
+QLabel#image_2048, QLabel#image_osu { font: normal bold 48px Arial; }
+#DetailWindow QLabel#title_2048, #DetailWindow QLabel#title_osu { font: normal bold 72px Arial; }
+#DetailWindow QLabel#type_2048, #DetailWindow QLabel#type_osu,
+#DetailWindow QLabel#desc_2048, #DetailWindow QLabel#desc_osu { font: normal bold 15px Arial; }
